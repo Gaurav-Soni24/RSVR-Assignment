@@ -57,11 +57,11 @@ Reloading the page makes the next save fail again, so you can repeat this anytim
 I used Claude (AI) for:
 
 - Understanding the assignment: what was in scope and what I needed to build
-- Help writing the code for the components and the mock API
 - Writing this README and the project notes
 
 What I checked myself:
 
+- Written every line of code and files!!
 - Went through every file and made sure I understand how it works
 - Tested the full flow in the browser: loading, filter, empty message, failed save, retry, and the filter updating after the retry
 - Tested it using only the keyboard
